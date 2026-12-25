@@ -12,7 +12,7 @@ openEDMDelay runs with zero dry-path latency, supports mono and stereo main audi
 
 | Feature | Details |
 | --- | --- |
-| Eight-tap beat grid | 8 taps over 1 to 16 steps across 16 straight, triplet, and dotted divisions (1/32 to 1/1 dotted), interactive Tap Field editing, and 12 rhythm templates |
+| Eight-tap beat grid | 8 taps over 1 to 16 steps across 16 straight, triplet, and dotted divisions (1/32 to 1/1 dotted, up to 96 beats, capped at 96 seconds), interactive Tap Field editing, and 12 rhythm templates |
 | Delay engines and routing | Stereo, Ping Pong, and Mono routing; Digital, Tape, BBD, and Lo-fi feedback characters with 2x oversampled feedback saturation, Drive, Motion, Wobble rate (0.05 to 8.00 Hz), and 5 wobble shapes |
 | Feedback and filtering | Feedback (0% to 97%), Decay, Feedback Hold freeze, and feedback High-pass and Low-pass filters with Off, 6, 12, 24, or 48 dB/oct slopes |
 | Per-tap shaping and groove | Swing, Shuffle/Broken grooves, Pattern Morph, and per-tap Chance, Ratchets (1 to 8), 12 dB/oct HP/LP filter, color, drive, and target step |
